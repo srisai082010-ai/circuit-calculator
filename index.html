@@ -14,11 +14,50 @@
     <label>Voltage (V)</label>
     <input type="number" id="voltage">
     <label>Current (A)</label>
-    <input type="number" id="current">
+    <input type="number"> id="current">
     <label>Resistance (Ω)</label>
     <input type="number" id="resistance">
     <button id="calculate">Calculate</button>
     <p id="result"></p>
-    <script src="script.js"></script>
+
+<hr>
+<h2>Series Resistance Calculator</h2>
+<p>Formula = R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub></p>
+
+<label for="r1">R<sub>1</sub> (Ω)</label>
+<input type="number" id="r1">
+<label for="r2">R<sub>2</sub> (Ω)</label>
+<input type="number" id="r2">
+<label for="r3">R<sub>3</sub> (Ω)</label>
+<input type="number"  id="r3">
+<button id="seriesCalculate">Calculate</button>
+<p id="seriesResult"></p>
+
+<hr>
+<h2>Parallel Resistance Calculator</h2>
+<p>Formula: R<sub>total</sub> = 1 &divide; (1/R<sub>1</sub>+ 1/R<sub>2</sub> + 1/R<sub>3</sub>)</p>
+<label for="p1">R<sub>1</sub>  (Ω)</label>
+<input type="number" id="p2">
+<label for="p2">R<sub>2</sub>  (Ω)</label>
+<input type="number" id="p3"
+<button id="parallelCalculate">Calculate</button>
+<p id="parallelResult"></p>
+
+<hr>
+<h2>Formula P = I x V</h2>
+
+<label for="Power"> Power (W)</label>
+<input type="number" id="power">
+<label for="voltage">Voltage (V)</label>
+<input type="number" id="powerVoltage">
+<label for="Current">Current (A)</label>
+<input type="number" id="powerCurrent">
+<button id="powerCalculate">Calculate</button>
+<p id="powerResult"></p>
+<script src="script.js"></script>
 </body>
 </html>
+
+
+
+

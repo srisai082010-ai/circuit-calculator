@@ -1,26 +1,66 @@
 const voltage = document.getElementById("voltage");
 const current = document.getElementById("current");
 const resistance = document.getElementById("resistance");
-const calculate = document.getElementById("calculate");
-const result = document.getElementById("result");
+const calculate = document.getElementById("calcualte");
+const result = document.getElementById("result")
 
 calculate.addEventListener("click", function() {
-    let v = parseFloat(voltage.value);
-    let i = parseFloat(current.value);
-    let r = parseFloat(resistance.value);
-
-    if (isNaN(v)) {
-        let answer = i * r;
-        result.textContent = "Voltage = " + answer + " V";
-    
-    } else if (isNaN(i)) {
-      let answer = v / r;
-      result.textContent = "Current = " + answer + " A"
-
-      } else if (isNaN(r)) {
-        let answer = v / i;
-        result.textContent = "Resistance = " + answer + " Ω"
-      }
+let v = parseFloat(voltage.value);
+let r = parseFloatresistance(resistance.value);
+let i = parseFloatcurrent(current.value);
 })
+
+if (isNaN(v)) {
+    let amswer = i * r;
+    result.textContent = "Voltage =" + answer + "V";
+} else if (isNaN(i)) {
+    let answer = v / r;
+    result.textContent = "Current =" + answer + "i";
+} else if (isNaN(r)) {
+    let answer = v / i;
+    result.textContent = "Resistance =" + answer + "Ω"
+}
+
+const r1 = document.getElementById("r1");
+const r2 = document.getElementById("r2");
+const r3 = document.getElementById("r3");
+const seriesCalculate = document.getElementById("seriesCalculate");
+const seriesResult = document.getElementById("seriesResult");
+
+seriesCalculate.addEventListener("click", function() {
+    let a = parseFloat(r1.value);
+    let b = parseFloat(r2.value);
+    let c = parseFloat(r3.value);
+
+    if (isNaN(a) || isNaN(b) || isNaN(C)); {
+        seriesResult.textContent = "Pleaser enter all three values. ";
+        return;
+    }
+    
+    let anaswer = a + b + c;
+    seriesResult.textContent = "R total = " + answer + "  Ω";
+});
+
+const p1 = document.getElementById("p1");
+const p2 = document.getElementById("p2");
+const p3 = document.getElementById("p3");
+const parallelCalculate = document.getElementById("parallelCalculate");
+const parallelResult = document.getElementById("parallelResult");
+
+parallelCalculate.addEventListener("click", function()     {
+    let a = parseFloat(p1.value);
+    let b = parseFloat(p2.value);
+    let c = parseFloat(p3.value);
+    
+    if (isNaN(a) || isNaN(b) || isNaN(c)) {
+        parallelResult.textContent = "Please enter all three values. ";
+        return;
+    }
+
+    let answer = 1 / (1/a + 1/b + 1/c);
+    parallelResult.textContent = "Total Resistance = " + answer .toFixed(2) + "  Ω";
+})
+
+
 
 
