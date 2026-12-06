@@ -1,7 +1,7 @@
 body {
-    background-color: lightslategray;
+    background-color: #0f172a;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: rgb(136, 136, 156);
+    color: white;
     font-size: 16px;
     padding: 15px;
     text-align: center;
@@ -17,7 +17,7 @@ input {
 }
 
 button {
-    background-color: blanchedalmond;
+    background-color: #2563eb;
     color: white;
     padding: 12px;
     border-radius: 10px;
