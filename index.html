@@ -9,6 +9,8 @@
 <body>
     <h1>Electricity Calculator</h1>
     <p> This website can be used to calculate electrical cirucit values. </p> 
+    
+   <div class="calculator">
     <h2>Ohm's Law calculator</h2>
     <p>Formula: V = I x R </p>
     <label>Voltage (V)</label>
@@ -19,8 +21,10 @@
     <input type="number" id="resistance">
     <button id="calculate">Calculate</button>
     <p id="result"></p>
+</div>
 
 <hr>
+<div class="calculator">
 <h2>Series Resistance Calculator</h2>
 <p>Formula = R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub></p>
 
@@ -32,8 +36,10 @@
 <input type="number"  id="r3">
 <button id="seriesCalculate">Calculate</button>
 <p id="seriesResult"></p>
+</div>
 
 <hr>
+<div class="calculator">
 <h2>Parallel Resistance Calculator</h2>
 <p>Formula: R<sub>total</sub> = 1 &divide (1/R<sub>1</sub>+ 1/R<sub>2</sub> + 1/R<sub>3</sub>)</p>
 <label for="p1">R<sub>1</sub>(Ω)</label>
@@ -44,10 +50,12 @@
 <input type="number" id="p3">
 <button id="parallelCalculate">Calculate</button>
 <p id="parallelResult"></p>
+</div>
 
 
 
 <hr>
+<div class="calculator">
 <h2>Watt's Law</h2>
 <p>Formula: P = V x I</p>
 
@@ -59,15 +67,10 @@
 <input type="number" id="powerCurrent">
 <button id="powerCalculate">Calculate</button>
 <p id="powerResult"></p>
-
-
-
-
-
+</div>
 <script src="script.js"></script>
 </body>
 </html>
-
 
 
 
