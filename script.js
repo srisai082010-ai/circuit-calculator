@@ -62,6 +62,25 @@ parallelCalculate.addEventListener("click", function() {
     parallelResult.textContent = "Total Resistance = " + answer .toFixed(2) + "  Ω";
 });
 
+const power = document.getElementById("power");
+const powerVoltage = document.getElementById("powerVoltage");
+const powerCurrent = document.getElementById("powerCurrent");
+const powerCalculate = document.getElementById("powerCalculate");
+const powerResult = document.getElementById("powerResult");
 
+powerCalculate.addEventListener("click", function(){
+    let p = parseFloat(power.value);
+    let v = parseFloat(powerVoltage.value);
+    let a = parseFloat(powerCurrent.value);
 
-
+  if (isNaN(p)) {
+    let answer = v * a;
+    powerResult.textContent = "Power = " + answer + " W";
+} else if (isNaN(v)) {
+    let answer = p / a;
+    powerResult.textContent = "Voltage = " + answer + " V";
+} else if (isNaN(a)) {
+    let answer = p / v;
+powerResult.textContent = "Current = " + answer + " A";
+}
+});
