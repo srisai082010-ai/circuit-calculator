@@ -31,9 +31,10 @@ seriesCalculate.addEventListener("click", function() {
     let a = parseFloat(r1.value);
     let b = parseFloat(r2.value);
     let c = parseFloat(r3.value);
-
-    if (isNaN(a) || isNaN(b) || isNaN(c)); {
-        seriesResult.textContent = "Pleaser enter all three values. ";
+    
+    console.log(a,b,c)
+    if (isNaN(a) || isNaN(b) || isNaN(c)) {
+        seriesResult.textContent = "Please enter all three values. ";
         return;
     }
     
@@ -47,7 +48,7 @@ const p3 = document.getElementById("p3");
 const parallelCalculate = document.getElementById("parallelCalculate");
 const parallelResult = document.getElementById("parallelResult");
 
-parallelCalculate.addEventListener("click", function()     {
+parallelCalculate.addEventListener("click", function() {
     let a = parseFloat(p1.value);
     let b = parseFloat(p2.value);
     let c = parseFloat(p3.value);
@@ -59,7 +60,7 @@ parallelCalculate.addEventListener("click", function()     {
 
     let answer = 1 / (1/a + 1/b + 1/c);
     parallelResult.textContent = "Total Resistance = " + answer .toFixed(2) + "  Ω";
-})
+});
 
 
 
