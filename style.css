@@ -31,10 +31,10 @@ button {
     border: none;
 }
 
-#result {
+#result, #seriesResult, #parallelResult, #powerResult {
     font-size: 24px;
     font-weight: 800;
-    color: azure;
+    color: #2563eb;
     margin-top: 20px;
     padding: 10px;
     text-align: center;
