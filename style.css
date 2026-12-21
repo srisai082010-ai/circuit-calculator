@@ -9,7 +9,7 @@ body {
 background-image: 
 linear-gradient(#dce3eb 1px, transparent 1px), 
 linear-gradient(90deg, #dce3eb 1px, transparent 1px);
-    background-size: 20px 20px;
+    background-size: 24px 24px;
 }
 input {
     width: 198px;
