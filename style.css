@@ -1,12 +1,16 @@
 body {
-    background-color: #0f172a;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: white;
+    background-color: #f5f2e7;
+    font-family: 'Courier New', Courier, monospace;
+    color:#203864;
+    text-align: center; 
     font-size: 16px;
-    padding: 15px;
-    text-align: center;
+    padding: 30px;
+    margin: 0;  
+background-image: 
+linear-gradient(#dce3eb 1px, transparent 1px), 
+linear-gradient(90deg, #dce3eb 1px, transparent 1px);
+    background-size: 20px 20px;
 }
-
 input {
     width: 198px;
     padding: 10px;
